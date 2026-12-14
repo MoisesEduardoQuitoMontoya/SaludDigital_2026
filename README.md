@@ -37,6 +37,14 @@ SaludDigital_2026/
 │   └── 5to_commit.png
 │   └── 6to_commit.png
 │
+├── evidence/
+│   └── evidence_1.png
+│   └── evidence_2.png
+│   └── evidence_3.png
+│   └── evidence_4.png
+│   └── evidence_5.png
+│   └── evidence_6.png
+│
 ├── scripts/
 │   └── 1_Crear_Carpetas.ipynb
 │   └── 2_Crear_Estructura.ipynb

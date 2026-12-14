@@ -28,6 +28,8 @@ SaludDigital_2026/
 │   └── job_jenkins3.png
 │   └── job_jenkins4.png
 │   └── job_jenkins5.png
+│   └── job_jenkins6.png
+│   └── job_jenkins7.png
 │
 ├── git/
 │   └── 1er_commit.png
@@ -36,6 +38,7 @@ SaludDigital_2026/
 │   └── 4to_commit.png
 │   └── 5to_commit.png
 │   └── 6to_commit.png
+│   └── 7mo_commit.png
 │
 ├── evidence/
 │   └── evidence_1.png
@@ -44,14 +47,16 @@ SaludDigital_2026/
 │   └── evidence_4.png
 │   └── evidence_5.png
 │   └── evidence_6.png
+│   └── evidence_7.png
 │
 ├── scripts/
 │   └── 1_Crear_Carpetas.ipynb
 │   └── 2_Crear_Estructura.ipynb
-│   └── 3_Generar_Data_Turismo.ipynb
+│   └── 3_Generar_Pacientes.ipynb
 │   └── 4_Proceso_ETL.ipynb
 │   └── 5_Loading_MongoDB.ipynb
 │   └── 6_Reportes.ipynb
+│   └── main.ipynb
 │
 ├── README.md
 ```
